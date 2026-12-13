@@ -67,6 +67,10 @@
     "title": "Burpee",
     "file": "burpee.gif"
   },
+  "butterfly-pose": {
+    "title": "Butterfly Pose",
+    "file": "butterfly-pose.gif"
+  },
   "cable-bicep-curls": {
     "title": "Cable Bicep Curls",
     "file": "cable-bicep-curls.gif"
@@ -155,6 +159,10 @@
     "title": "Hanging Knee Raise",
     "file": "hanging-knee-raise.gif"
   },
+  "happy-baby-pose": {
+    "title": "Happy Baby Pose",
+    "file": "happy-baby-pose.gif"
+  },
   "hip-abduction": {
     "title": "Hip Abduction",
     "file": "hip-abduction.gif"
@@ -190,6 +198,10 @@
   "leg-extension": {
     "title": "Leg Extension",
     "file": "leg-extension.gif"
+  },
+  "lying-figure-4-stretch": {
+    "title": "Lying Figure 4 Stretch",
+    "file": "lying-figure-4-stretch.gif"
   },
   "mountain-climber": {
     "title": "Mountain Climber",
@@ -334,5 +346,9 @@
   "wrist-curls": {
     "title": "Wrist Curls",
     "file": "wrist-curls.gif"
+  },
+  "wrist-curls-machine": {
+    "title": "Wrist Curls Machine",
+    "file": "wrist-curls-machine.gif"
   }
 }
