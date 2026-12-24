@@ -7,6 +7,10 @@
     "title": "Back Extension",
     "file": "back-extension.gif"
   },
+  "band-front-raise-pulses": {
+    "title": "Band Front Raise Pulses",
+    "file": "band-front-raise-pulses.gif"
+  },
   "band-hold-knee-raises": {
     "title": "Band Hold Knee Raises",
     "file": "band-hold-knee-raises.gif"
@@ -42,6 +46,10 @@
   "barbell-spider-curl": {
     "title": "Barbell Spider Curl",
     "file": "barbell-spider-curl.gif"
+  },
+  "bear-plank-rockback": {
+    "title": "Bear Plank Rockback",
+    "file": "bear_plank_rockback.gif"
   },
   "bench-dips": {
     "title": "Bench Dips",
@@ -83,6 +91,10 @@
     "title": "Cable Kickback",
     "file": "cable-kickback.gif"
   },
+  "cable-pullover": {
+    "title": "Cable Pullover",
+    "file": "cable-pullover.gif"
+  },
   "cable-shoulder-rotation": {
     "title": "Cable Shoulder Rotation",
     "file": "cable-shoulder-rotation.gif"
@@ -107,17 +119,9 @@
     "title": "Cobra",
     "file": "cobra.gif"
   },
-  "db-rear-delt-raise": {
-    "title": "DB Rear Delt Raise",
-    "file": "db-rear-delt-raise.gif"
-  },
-  "decline-crunch": {
-    "title": "Decline Crunch",
-    "file": "decline-crunch.gif"
-  },
-  "downward-dog-to-lizard-lunges": {
-    "title": "Downward Dog to Lizard Lunges",
-    "file": "downward-dog-to-lizard-lunges.gif"
+  "dead-bug": {
+    "title": "Dead Bug",
+    "file": "dead-bug.gif"
   },
   "db-bicep-curls": {
     "title": "Dumbbell Bicep Curls",
@@ -131,13 +135,29 @@
     "title": "Dumbbell Leg Curls",
     "file": "db-leg-curls.gif"
   },
+  "db-rear-delt-raise": {
+    "title": "DB Rear Delt Raise",
+    "file": "db-rear-delt-raise.gif"
+  },
   "db-shrugs": {
     "title": "Dumbbell Shrugs",
     "file": "db-shrugs.gif"
   },
+  "decline-crunch": {
+    "title": "Decline Crunch",
+    "file": "decline-crunch.gif"
+  },
+  "downward-dog-to-lizard-lunges": {
+    "title": "Downward Dog to Lizard Lunges",
+    "file": "downward-dog-to-lizard-lunges.gif"
+  },
   "face-pull": {
     "title": "Face Pull",
     "file": "face-pull.gif"
+  },
+  "figure-4-crunches": {
+    "title": "Figure 4 Crunches",
+    "file": "figure-4-crunches.gif"
   },
   "frog-pump": {
     "title": "Frog Pump",
@@ -187,6 +207,10 @@
     "title": "Jump Rope",
     "file": "jump-rope.gif"
   },
+  "lateral-bear-crawl": {
+    "title": "Lateral Bear Crawl",
+    "file": "lateral-bear-crawl.gif"
+  },
   "lateral-raise": {
     "title": "Lateral Raise",
     "file": "lateral-raise.gif"
@@ -198,6 +222,10 @@
   "leg-extension": {
     "title": "Leg Extension",
     "file": "leg-extension.gif"
+  },
+  "lying-band-hip-abduction": {
+    "title": "Lying Band Hip Abduction",
+    "file": "lying-band-hip-abduction.gif"
   },
   "lying-figure-4-stretch": {
     "title": "Lying Figure 4 Stretch",
@@ -219,6 +247,10 @@
     "title": "Plank",
     "file": "plank.gif"
   },
+  "prone-y-t-w-raises": {
+    "title": "Prone Y-T-W Raises",
+    "file": "prone-y-t-w-raises.gif"
+  },
   "puppy-pose": {
     "title": "Puppy Pose",
     "file": "puppy-pose.gif"
@@ -230,6 +262,10 @@
   "quadruped-wrist-circle": {
     "title": "Quadruped Wrist Circle",
     "file": "quadruped-wrist-circle.gif"
+  },
+  "reverse-lunge-knee": {
+    "title": "Reverse Lunge Knee",
+    "file": "reverse-lunge-knee.gif"
   },
   "reverse-nordic": {
     "title": "Reverse Nordic",
@@ -275,10 +311,6 @@
     "title": "Side Lunges",
     "file": "side-lunges.gif"
   },
-  "single-arm-cable-pullover": {
-    "title": "Single-Arm Cable Pullover",
-    "file": "single-arm-cable-pullover.gif"
-  },
   "single-arm-cable-triceps-extension": {
     "title": "Single-Arm Cable Triceps Extension",
     "file": "single-arm-cable-triceps-extension.gif"
@@ -311,6 +343,10 @@
     "title": "Step Hops",
     "file": "step-hops.gif"
   },
+  "step-ups": {
+    "title": "Step Ups",
+    "file": "step-ups.gif"
+  },
   "sumo-squats": {
     "title": "Sumo Squats",
     "file": "sumo-squats.gif"
@@ -318,6 +354,10 @@
   "superman-pulses": {
     "title": "Superman Pulses",
     "file": "superman-pulses.gif"
+  },
+  "superman-row": {
+    "title": "Superman Row",
+    "file": "superman-row.gif"
   },
   "t-bar-barbell-row": {
     "title": "T-Bar Barbell Row",
@@ -334,6 +374,22 @@
   "trx-y-raises": {
     "title": "TRX Y Raises",
     "file": "trx-y-raises.gif"
+  },
+  "walking-lunges": {
+    "title": "Walking Lunges",
+    "file": "walking-lunges.gif"
+  },
+  "wall-calf-raise": {
+    "title": "Wall Calf Raise",
+    "file": "wall-calf-raise.gif"
+  },
+  "wall-pushups": {
+    "title": "Wall Push-ups",
+    "file": "wall-pushups.gif"
+  },
+  "wall-squat-hip-abduction": {
+    "title": "Wall Squat Hip Abduction",
+    "file": "wall-squat-hip-abduction.gif"
   },
   "wide-grip-cable-row": {
     "title": "Wide-Grip Cable Row",
